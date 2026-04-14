@@ -75,7 +75,7 @@ export default function Hero() {
             className="px-7 py-3 rounded-lg bg-blue-600 text-white font-semibold text-sm hover:bg-blue-500 transition-colors">
             View Projects
           </motion.button>
-          <motion.a href="#" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
+          <motion.a href="/RaghavResume.pdf" download="RaghavResume.pdf" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.97 }}
             className="px-7 py-3 rounded-lg border border-gray-300 dark:border-white/10 text-gray-600 dark:text-slate-300 text-sm font-semibold hover:border-blue-600 dark:hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
             Download CV
           </motion.a>

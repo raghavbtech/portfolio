@@ -91,7 +91,7 @@ export default function Navbar() {
             )}
           </button>
 
-          <a href="#" className="px-5 py-2 rounded text-sm font-semibold bg-blue-600 text-white hover:bg-blue-500 transition-colors">
+          <a href="/RaghavResume.pdf" target="_blank" rel="noopener noreferrer" className="px-5 py-2 rounded text-sm font-semibold bg-blue-600 text-white hover:bg-blue-500 transition-colors">
             Resume
           </a>
         </div>
