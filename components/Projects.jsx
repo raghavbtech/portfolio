@@ -8,25 +8,19 @@ const projects = [
     title: "AI Finance System",
     description: "Full-stack financial management app with AI-driven spending insights. Django REST backend, React frontend, OpenAI API for smart recommendations.",
     tech: ["Python", "Django", "React", "OpenAI API", "PostgreSQL"],
-    github: "#", demo: "#",
+    github: "https://github.com/raghavbtech/ai-finance", demo: "https://ai-finance-three-ivory.vercel.app/",
   },
   {
     title: "CreditLens",
     description: "Credit risk assessment tool. Predicts loan default probability from applicant data using a trained classifier with SHAP explainability.",
     tech: ["Python", "Scikit-learn", "Flask", "SHAP", "Pandas"],
-    github: "#", demo: "#",
+    github: "https://github.com/raghavbtech/creditlens-ml-app", demo: "https://creditlens.streamlit.app/",
   },
   {
     title: "Power Plant Output Prediction",
     description: "Regression model on environmental sensor data to predict power plant electrical output. Stacked ensemble hit 93% R² score.",
     tech: ["Python", "PyTorch", "NumPy", "Matplotlib"],
-    github: "#", demo: null,
-  },
-  {
-    title: "AI Assistant",
-    description: "Multi-turn conversational assistant on OpenAI and Gemini APIs. Supports file context, conversation history, and a clean chat UI.",
-    tech: ["Next.js", "OpenAI API", "Gemini API", "Tailwind CSS"],
-    github: "#", demo: "#",
+    github: "https://github.com/raghavbtech/PowerPlant-Prediction", demo: "https://powerplant-prediction.streamlit.app/",
   },
 ];
 
