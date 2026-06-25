@@ -5,6 +5,13 @@ import { motion, useInView } from "framer-motion";
 
 const projects = [
   {
+    title: "Blood Donation",
+    description: "Full-stack platform connecting blood donors with recipients. Real-time donor search by blood group and location, request management, and donor registration — built with Next.js and Supabase.",
+    tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    github: "https://github.com/raghavbtech/Blood_Donation",
+    demo: "https://blood-donation-ivory-two.vercel.app/",
+  },
+  {
     title: "AI Finance System",
     description: "Full-stack financial management app with AI-driven spending insights. Django REST backend, React frontend, OpenAI API for smart recommendations.",
     tech: ["Python", "Django", "React", "OpenAI API", "PostgreSQL"],
