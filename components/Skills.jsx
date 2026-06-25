@@ -20,7 +20,7 @@ const categories = [
     label: "Backend",
     skills: [
       { name: "Python",     icon: "python" },
-      { name: "Django",     icon: "django",      invert: true },
+      { name: "Django" },
       { name: "Flask",      icon: "flask",       invert: true },
       { name: "PostgreSQL", icon: "postgresql" },
       { name: "Node.js",    icon: "nodejs" },
@@ -74,14 +74,16 @@ export default function Skills() {
                     initial={{ opacity: 0, scale: 0.9 }} animate={visible ? { opacity: 1, scale: 1 } : {}} transition={{ duration: 0.3, delay: ci * 0.08 + si * 0.05 }}
                     whileHover={{ y: -3 }}
                     className="flex items-center gap-2.5 px-4 py-2.5 rounded-lg border border-gray-200 dark:border-white/8 bg-white dark:bg-white/4 shadow-sm dark:shadow-none cursor-default transition-all duration-200 hover:border-blue-300 dark:hover:border-blue-500/40 hover:shadow-md dark:hover:bg-white/7">
-                    <img
-                      src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}/${skill.icon}-original.svg`}
-                      alt={skill.name}
-                      width={22}
-                      height={22}
-                      className={skill.invert ? "dark:invert" : ""}
-                      onError={(e) => { e.target.src = `https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}/${skill.icon}-plain.svg`; }}
-                    />
+                    {skill.icon && (
+                      <img
+                        src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}/${skill.icon}-original.svg`}
+                        alt={skill.name}
+                        width={22}
+                        height={22}
+                        className={skill.invert ? "dark:invert" : ""}
+                        onError={(e) => { e.target.src = `https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${skill.icon}/${skill.icon}-plain.svg`; }}
+                      />
+                    )}
                     <span className="text-sm text-gray-700 dark:text-slate-300 font-medium">{skill.name}</span>
                   </motion.div>
                 ))}
